@@ -1,0 +1,22 @@
+spring:
+    application:
+        name: security_practise
+    profiles:
+        active: local
+
+    datasource:
+        driver-class-name: org.postgresql.Driver
+        url: jdbc:postgresql://localhost:5432/security_auth
+        password: admin123
+        username: postgres
+    jpa:
+        show-sql: true
+        hibernate:
+            ddl-auto: update
+
+logging:
+    level:
+        "[org.springframework.security.web]": DEBUG
+
+server:
+    port: 8088
